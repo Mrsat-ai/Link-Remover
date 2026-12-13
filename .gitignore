@@ -19,3 +19,4 @@ tmp_clone/
 session_config.json
 user_langs.json
 unknown_errors.txt
+!.env.example
